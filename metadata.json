@@ -1,0 +1,6 @@
+{
+  "name": "RedPDF",
+  "description": "Professional dark-themed PDF utility app with red accents. Features: PDF viewing, merge, split, compress, image conversion, page rotation, password protection, and watermarking. Fully supports English & Arabic (RTL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
